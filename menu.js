@@ -19,26 +19,14 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   const registerUrl = "/kayit/";
+  const trialUrl = "/kayit/#spor-okulu";
 
   navWrapper.classList.add("site-header");
   navWrapper.innerHTML = `
-    <div class="utility-bar">
-      <div class="utility-bar__inner">
-        <p class="utility-bar__note">Menemen Gelişim Spor Kulübü</p>
-        <div class="utility-bar__actions">
-          <div class="utility-bar__social">
-            <a href="https://www.instagram.com/menemengelisimsk/" target="_blank" rel="noopener" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
-            <a href="https://www.youtube.com/@menemengsk" target="_blank" rel="noopener" aria-label="YouTube"><i class="ri-youtube-fill"></i></a>
-          </div>
-          <a href="/iletisim/">İletişim</a>
-        </div>
-      </div>
-    </div>
     <nav class="main-nav" aria-label="Ana menü">
       <div class="nav__logo">
-        <a href="/"><img src="/assets/logo.png" alt="Menemen Gelişim Spor Kulübü" width="120" height="120" /></a>
-        <p class="nav__brand-script" aria-hidden="true">Menemen Gelişim SK</p>
-      </div>
+        <a href="/" aria-label="Menemen Gelişim Spor Kulübü — Ana sayfa"><img src="/assets/logo.png" alt="Menemen Gelişim Spor Kulübü" width="120" height="120" /></a>
+              </div>
       <button class="menu-toggle" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="primary-nav">
         <i class="ri-menu-line" aria-hidden="true"></i>
       </button>
@@ -50,20 +38,21 @@ document.addEventListener("DOMContentLoaded", function () {
             <p class="mobile-nav-hero__title">Keşfet</p>
           </div>
         </li>
-        <li class="link" data-index="01"><a href="/">Ana Sayfa</a></li>
+        <li class="link link--home" data-index="01"><a href="/">Ana Sayfa</a></li>
         <li class="link has-dropdown" data-index="02">
-          <a href="/vizyon/" aria-haspopup="true">Kulübümüz <i class="ri-arrow-down-s-line" aria-hidden="true"></i></a>
+          <a href="/vizyon/" aria-haspopup="true">Hakkımızda <i class="ri-arrow-down-s-line" aria-hidden="true"></i></a>
           <div class="dropdown" role="menu">
             <a href="/vizyon/" role="menuitem">Vizyon &amp; Misyon</a>
-            <a href="/antrenor/" role="menuitem">Antrenörler</a>
-            <a href="/#yas-gruplari" role="menuitem">Yaş Grupları</a>
+            <a href="/#tanitim" role="menuitem">Tanıtım Videosu</a>
+            <a href="/gallery/" role="menuitem">Galeri</a>
           </div>
         </li>
-        <li class="link" data-index="03"><a href="/program/">Antrenman Programı</a></li>
-        <li class="link" data-index="04"><a href="/antrenor/">Antrenörler</a></li>
-        <li class="link" data-index="05"><a href="/duyurular/">Duyurular</a></li>
-        <li class="link" data-index="06"><a href="/gallery/">Galeri</a></li>
-        <li class="link" data-index="07"><a href="/iletisim/">İletişim</a></li>
+        <li class="link" data-index="03"><a href="/program/">Futbol Akademisi</a></li>
+        <li class="link" data-index="04"><a href="/#yas-gruplari">Takımlarımız</a></li>
+        <li class="link" data-index="05"><a href="/antrenor/">Antrenörlerimiz</a></li>
+        <li class="link" data-index="06"><a href="/#performans">Performans Merkezi</a></li>
+        <li class="link" data-index="07"><a href="/duyurular/">Haberler</a></li>
+        <li class="link" data-index="08"><a href="/iletisim/">İletişim</a></li>
         <li class="mobile-nav-signature" aria-hidden="true">
           <span class="mobile-nav-signature__rule"></span>
           <p class="mobile-nav-signature__brand">Menemen Gelişim SK</p>
@@ -78,11 +67,11 @@ document.addEventListener("DOMContentLoaded", function () {
           </div>
         </li>
         <li class="mobile-cta">
-          <a href="${registerUrl}" class="btn btn--primary">Ön Kayıt</a>
+          <a href="${trialUrl}" class="btn btn--primary">Ücretsiz Deneme Antrenmanı</a>
         </li>
       </ul>
       <div class="nav__cta">
-        <a href="${registerUrl}" class="btn btn--primary">Ön Kayıt</a>
+        <a href="${trialUrl}" class="btn btn--primary">Ücretsiz Deneme Antrenmanı</a>
       </div>
     </nav>
   `;
@@ -251,7 +240,9 @@ document.addEventListener("DOMContentLoaded", function () {
   navWrapper.querySelectorAll(".nav__links .link").forEach(function (item) {
     const link = item.querySelector(":scope > a");
     if (!link) return;
-    const href = normalizePath((link.getAttribute("href") || "").split("#")[0] || "/");
+    const rawHref = link.getAttribute("href") || "";
+    if (rawHref.indexOf("#") !== -1) return;
+    const href = normalizePath(rawHref || "/");
     if (href === current) {
       item.classList.add("active");
     }
