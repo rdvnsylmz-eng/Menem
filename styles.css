@@ -4682,3 +4682,31 @@ html.js-intro .g-hero .g-wrap > * { animation: g-failsafe 0s 2.5s forwards; }
   .page-hero + .section--dark,
   .page-hero + section.section--dark { margin-top: -24px; padding-top: calc(var(--space-9) + 24px); }
 }
+
+/* Mobile drawer padding: plain longhands so iOS Safari never drops the whole
+   shorthand (a nested var/clamp/env value made it compute to 0 there). */
+@media (max-width: 900px) {
+  body .nav__links.active {
+    padding-top: 16px;
+    padding-right: 20px;
+    padding-bottom: 24px;
+    padding-left: 20px;
+  }
+  @supports (padding-top: max(1px, env(safe-area-inset-top))) {
+    body .nav__links.active {
+      padding-top: max(16px, env(safe-area-inset-top));
+      padding-bottom: max(24px, env(safe-area-inset-bottom));
+      padding-left: max(20px, env(safe-area-inset-left));
+      padding-right: max(20px, env(safe-area-inset-right));
+    }
+  }
+  /* keep the hero row clear of the fixed close button */
+  body .nav__links.active .mobile-nav-hero { padding-right: 64px; }
+  body .nav__links.active .mobile-cta { margin-top: 20px; }
+}
+@media (max-width: 900px) {
+  body.nav-open .site-header { border-bottom-color: transparent; }
+}
+@media (max-width: 900px) and (max-height: 760px) {
+  body .nav__links.active .mobile-nav-signature { display: none; }
+}
