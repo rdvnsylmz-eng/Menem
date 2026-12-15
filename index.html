@@ -26,7 +26,7 @@
       href="https://cdn.jsdelivr.net/npm/remixicon@3.4.0/fonts/remixicon.css"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/styles.css?v=75" />
+    <link rel="stylesheet" href="/styles.css?v=76" />
     <script>
       if (!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches)) {
         document.documentElement.classList.add("js-intro");
@@ -93,47 +93,146 @@
       </div>
     </aside>
 
-    <section class="hero" aria-label="Menemen Gelişim Spor Kulübü">
+    <section class="hero hero--premium" aria-labelledby="hero-title">
       <div class="hero__media">
-        <img src="/assets/fg1.jpg" alt="Menemen GSK antrenörü ve sporcu sahada" width="1600" height="900" fetchpriority="high">
+        <img src="/assets/opt/fg1-960.webp" srcset="/assets/opt/fg1-480.webp 480w, /assets/opt/fg1-960.webp 960w, /assets/opt/fg1-1600.webp 1600w" sizes="100vw" alt="Menemen GSK antrenörü ve sporcu sahada" width="1600" height="1066" fetchpriority="high">
       </div>
       <div class="hero__overlay" aria-hidden="true"></div>
       <div class="hero__content">
-        <span class="hero__eyebrow">4 Yaş ve Üzeri Çocuk &amp; Gençlik Futbolu</span>
-        <h1><span>MENEMEN</span> GELİŞİM SPOR KULÜBÜ</h1>
-        <p class="hero__lead">
-          Futbol, sadece bir oyun değil; karakter, disiplin ve takım ruhunun sahadaki yansımasıdır.
-          Modern antrenman sistemlerimiz ve UEFA lisanslı antrenör kadromuz ile gençlerimizi hem sahada hem hayatta başarılı bireyler olarak yetiştiriyoruz.
-        </p>
+        <h1 id="hero-title">
+          <span class="hero__kicker">Menemen Gelişim Spor Kulübü</span>
+          <span class="hero__headline">Gelişim <em>disiplinle</em> başlar.</span>
+        </h1>
+        <p class="hero__lead">Menemen’de çocuklar ve gençler için profesyonel futbol eğitimi.</p>
+        <p class="hero__badge"><i class="ri-shield-star-line" aria-hidden="true"></i> UEFA lisanslı antrenör kadrosu</p>
         <div class="hero__actions">
-          <a class="btn btn--primary" href="/kayit/">Ön Kayıt <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
-          <a class="btn btn--secondary" href="#tanitim">Tanıtımı İzle</a>
+          <a class="btn btn--yellow btn--lg" href="/kayit/#spor-okulu">Ücretsiz Deneme Antrenmanı <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
+          <a class="btn btn--glass btn--lg" href="#kulubumuz">Kulübümüzü Tanıyın</a>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#kulubumuz" aria-label="Aşağı kaydır"><i class="ri-arrow-down-line" aria-hidden="true"></i></a>
+    </section>
+
+    <section class="section section--dark bento-section" id="kulubumuz" aria-labelledby="club-title">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="section__eyebrow">Kulübümüz</span>
+            <h2 class="section__title" id="club-title">Sahada ve hayatta gelişim</h2>
+            <p class="section__lead">Futbol, sadece bir oyun değil; karakter, disiplin ve takım ruhunun sahadaki yansımasıdır. Modern antrenman sistemlerimiz ve UEFA lisanslı antrenör kadromuz ile gençlerimizi hem sahada hem hayatta başarılı bireyler olarak yetiştiriyoruz.</p>
+          </div>
+          <a class="section__link" href="/vizyon/">Vizyon &amp; Misyon <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
+        </div>
+        <div class="bento">
+          <a class="bento__card bento__card--xl reveal" href="/vizyon/">
+            <img src="/assets/opt/gsk-medal-960.webp" srcset="/assets/opt/gsk-medal-480.webp 480w, /assets/opt/gsk-medal-960.webp 960w, /assets/opt/gsk-medal-1350.webp 1350w" sizes="(min-width: 900px) 50vw, 100vw" alt="Menemen GSK antrenörü sporcularla sahada" width="1350" height="1800" loading="lazy" decoding="async">
+            <span class="bento__body">
+              <span class="bento__meta">01 · Futbol Akademisi</span>
+              <span class="bento__title">Gelecek, burada gelişiyor</span>
+              <span class="bento__text">Burada çocuklarınız sadece top peşinde koşmaz; değerli bir ailenin parçası olur, kendi potansiyelini keşfeder ve hayata daha güçlü hazırlanır.</span>
+              <span class="bento__cta">Devamını oku <i class="ri-arrow-right-up-line" aria-hidden="true"></i></span>
+            </span>
+          </a>
+          <a class="bento__card bento__card--wide reveal" href="/antrenor/">
+            <img src="/assets/opt/gsk-session-960.webp" srcset="/assets/opt/gsk-session-480.webp 480w, /assets/opt/gsk-session-960.webp 960w, /assets/opt/gsk-session-1350.webp 1350w" sizes="(min-width: 900px) 50vw, 100vw" alt="Menemen GSK antrenörü sahada sporculara eğitim veriyor" width="1350" height="1800" loading="lazy" decoding="async">
+            <span class="bento__body">
+              <span class="bento__meta">02 · Teknik Kadro</span>
+              <span class="bento__title">UEFA lisanslı antrenör kadrosu</span>
+              <span class="bento__cta">Antrenörler <i class="ri-arrow-right-up-line" aria-hidden="true"></i></span>
+            </span>
+          </a>
+          <a class="bento__card reveal" href="#yas-gruplari">
+            <img src="/assets/opt/gsk-tactic-960.webp" srcset="/assets/opt/gsk-tactic-480.webp 480w, /assets/opt/gsk-tactic-960.webp 960w, /assets/opt/gsk-tactic-1350.webp 1350w" sizes="(min-width: 900px) 25vw, 100vw" alt="Menemen GSK antrenörü sporculara taktik tahtasında anlatıyor" width="1350" height="1800" loading="lazy" decoding="async">
+            <span class="bento__body">
+              <span class="bento__meta">03 · Performans Analizi</span>
+              <span class="bento__title">Lig düzeyinde rekabet ve performans analizi</span>
+              <span class="bento__cta">Yaş grupları <i class="ri-arrow-right-up-line" aria-hidden="true"></i></span>
+            </span>
+          </a>
+          <a class="bento__card reveal" href="/duyurular/">
+            <img src="/assets/opt/gsk-kit-960.webp" srcset="/assets/opt/gsk-kit-480.webp 480w, /assets/opt/gsk-kit-960.webp 960w, /assets/opt/gsk-kit-1170.webp 1170w" sizes="(min-width: 900px) 25vw, 100vw" alt="Menemen GSK resmi forma" width="1170" height="1560" loading="lazy" decoding="async">
+            <span class="bento__body">
+              <span class="bento__meta">04 · Kulüp Kimliği ve Başarılar</span>
+              <span class="bento__title">Resmi forma, marka ve kulüp haberleri</span>
+              <span class="bento__cta">Duyurular <i class="ri-arrow-right-up-line" aria-hidden="true"></i></span>
+            </span>
+          </a>
         </div>
       </div>
     </section>
 
-    <section class="stats-band" aria-label="Kulüp özet bilgileri">
-      <div class="container stats-band__grid">
-        <div class="stat">
-          <span class="stat__num"><span data-count="4">4</span>+</span>
-          <span class="stat__label">Yaşından itibaren futbol</span>
+    <section class="section section--dark section--deep" id="yas-gruplari" aria-labelledby="ages-title">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <span class="section__eyebrow">Futbol</span>
+            <h2 class="section__title" id="ages-title">Yaş Grupları</h2>
+            <p class="section__lead">Her yaş grubuna özel gelişim odaklı antrenman yaklaşımı.</p>
+          </div>
+          <a class="section__link" href="/program/">Antrenman Programı <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
         </div>
-        <div class="stat">
-          <span class="stat__num"><span data-count="4">4</span></span>
-          <span class="stat__label">Yaş grubu</span>
-        </div>
-        <div class="stat">
-          <span class="stat__num"><span data-count="5">5</span></span>
-          <span class="stat__label">Kişilik teknik kadro</span>
-        </div>
-        <div class="stat">
-          <span class="stat__num">UEFA</span>
-          <span class="stat__label">Lisanslı antrenörler</span>
+        <div class="ages__grid">
+          <article class="age-card reveal">
+            <span class="age-card__index">01</span>
+            <h3 class="age-card__num">4–7 <span>Yaş</span></h3>
+            <p class="age-card__label">Gelişim hedefleri</p>
+            <ul class="age-card__goals"><li>Futbola başlangıç</li><li>Oyunla öğrenme</li><li>Temel motor beceriler</li></ul>
+            <a class="age-card__link" href="/program/">Antrenman programı <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
+          </article>
+          <article class="age-card reveal">
+            <span class="age-card__index">02</span>
+            <h3 class="age-card__num">8–10 <span>Yaş</span></h3>
+            <p class="age-card__label">Gelişim hedefleri</p>
+            <ul class="age-card__goals"><li>Teknik gelişim</li><li>Pas ve şut</li><li>Koordinasyon</li></ul>
+            <a class="age-card__link" href="/program/">Antrenman programı <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
+          </article>
+          <article class="age-card reveal">
+            <span class="age-card__index">03</span>
+            <h3 class="age-card__num">11–14 <span>Yaş</span></h3>
+            <p class="age-card__label">Gelişim hedefleri</p>
+            <ul class="age-card__goals"><li>Taktik anlayış</li><li>Fiziksel gelişim</li><li>Takım oyununa geçiş</li></ul>
+            <a class="age-card__link" href="/program/">Antrenman programı <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
+          </article>
+          <article class="age-card reveal">
+            <span class="age-card__index">04</span>
+            <h3 class="age-card__num">15+ <span>Gelişim</span></h3>
+            <p class="age-card__label">Gelişim hedefleri</p>
+            <ul class="age-card__goals"><li>Lig düzeyinde rekabet</li><li>Performans analizi</li><li>Profesyonel yönlendirme</li></ul>
+            <a class="age-card__link" href="/program/">Antrenman programı <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="section section--dark video-feature" id="tanitim" aria-labelledby="video-title">
+    <section class="section section--light" aria-labelledby="philosophy-title">
+      <div class="container">
+        <div class="philosophy">
+          <div class="philosophy__media reveal">
+            <img src="/assets/opt/gsk-huddle-960.webp" srcset="/assets/opt/gsk-huddle-480.webp 480w, /assets/opt/gsk-huddle-960.webp 960w, /assets/opt/gsk-huddle-1350.webp 1350w" sizes="(min-width: 900px) 45vw, 100vw" alt="Menemen GSK antrenörü sporculara taktik anlatıyor" width="1350" height="1800" loading="lazy" decoding="async">
+          </div>
+          <div class="philosophy__content reveal">
+            <span class="section__eyebrow">Gelişim Felsefesi</span>
+            <h2 class="section__title" id="philosophy-title">Karakter, disiplin ve takım ruhu</h2>
+            <p>
+              Futbol branşımızın antrenör kadrosu, alanında uzman ve UEFA lisanslı eğitmenlerden oluşmaktadır.
+              Antrenörlerimiz, sadece sahada değil, gençlerin sosyal ve ahlaki gelişiminde de rol model olmayı hedeflemektedir.
+            </p>
+            <p>
+              Amacımız sadece iyi futbolcular değil; disiplinli, takım ruhuna sahip, centilmen, özgüvenli ve sorumluluk sahibi bireyler yetiştirmektir.
+            </p>
+            <ul class="values">
+              <li class="value"><span class="value__icon"><i class="ri-football-line" aria-hidden="true"></i></span><span><strong>Teknik ve taktik gelişim</strong><span>Her yaş grubuna özel, modern antrenman sistemleri.</span></span></li>
+              <li class="value"><span class="value__icon"><i class="ri-medal-line" aria-hidden="true"></i></span><span><strong>Karakter ve disiplin</strong><span>Disiplinli, centilmen ve sorumluluk sahibi bireyler.</span></span></li>
+              <li class="value"><span class="value__icon"><i class="ri-line-chart-line" aria-hidden="true"></i></span><span><strong>Performans analizi</strong><span>Lig düzeyinde rekabet ve performans analizi.</span></span></li>
+              <li class="value"><span class="value__icon"><i class="ri-user-follow-line" aria-hidden="true"></i></span><span><strong>Bireysel gelişim ve takip</strong><span>Her sporcunun kendi potansiyelini keşfetmesi.</span></span></li>
+            </ul>
+            <a class="btn btn--outline-dark" href="/vizyon/">Vizyon &amp; Misyon</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark section--deep video-feature" id="tanitim" aria-labelledby="video-title">
       <div class="container">
         <div class="section__head">
           <div>
@@ -157,153 +256,7 @@
       </div>
     </section>
 
-    <section class="section section--dark featured" aria-labelledby="featured-title">
-      <div class="container">
-        <div class="section__head">
-          <div>
-            <span class="section__eyebrow">Kulüp</span>
-            <h2 class="section__title" id="featured-title">Menemen GSK</h2>
-          </div>
-          <a class="section__link" href="/vizyon/">Vizyon &amp; Misyon <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
-        </div>
-        <div class="featured__grid">
-          <article class="story-card story-card--featured reveal">
-            <div class="story-card__media">
-              <img src="/assets/gsk-medal.jpg" alt="Menemen GSK antrenörü sporcularla sahada" loading="lazy" width="1350" height="1800">
-            </div>
-            <div class="story-card__body">
-              <p class="story-card__meta">Gelişim Felsefesi</p>
-              <h3 class="story-card__title">Gelecek, burada gelişiyor</h3>
-              <p class="story-card__text">
-                Burada çocuklarınız sadece top peşinde koşmaz; değerli bir ailenin parçası olur, kendi potansiyelini keşfeder ve hayata daha güçlü hazırlanır.
-              </p>
-              <a class="story-card__link" href="/vizyon/">Devamını oku <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
-            </div>
-          </article>
-          <div class="featured__side">
-            <article class="story-card story-card--compact reveal">
-              <div class="story-card__media">
-                <img src="/assets/gsk-kit.jpg" alt="Menemen GSK resmi forma" loading="lazy" width="1170" height="1560">
-              </div>
-              <div class="story-card__body">
-                <p class="story-card__meta">Kulüp Kimliği</p>
-                <h3 class="story-card__title">Resmi forma ve marka</h3>
-                <a class="story-card__link" href="/gallery/">Galeriyi gör <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
-              </div>
-            </article>
-            <article class="story-card story-card--compact reveal">
-              <div class="story-card__media">
-                <img src="/assets/gsk-session.jpg" alt="Menemen GSK antrenörü sahada sporculara eğitim veriyor" loading="lazy" width="1350" height="1800">
-              </div>
-              <div class="story-card__body">
-                <p class="story-card__meta">Teknik Kadro</p>
-                <h3 class="story-card__title">UEFA lisanslı antrenör kadrosu</h3>
-                <a class="story-card__link" href="/antrenor/">Antrenörler <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
-              </div>
-            </article>
-            <article class="story-card story-card--compact reveal">
-              <div class="story-card__media">
-                <img src="/assets/gsk-action.jpg" alt="Menemen GSK sporcusu antrenmanda top peşinde" loading="lazy" width="1350" height="1800">
-              </div>
-              <div class="story-card__body">
-                <p class="story-card__meta">Futbol Branşı</p>
-                <h3 class="story-card__title">4 yaşından itibaren altyapı eğitimi</h3>
-                <a class="story-card__link" href="#yas-gruplari">Yaş grupları <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
-              </div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--dark" id="yas-gruplari" aria-labelledby="ages-title">
-      <div class="container">
-        <div class="section__head">
-          <div>
-            <span class="section__eyebrow">Futbol</span>
-            <h2 class="section__title" id="ages-title">Yaş Grupları</h2>
-            <p class="section__lead">Her yaş grubuna özel gelişim odaklı antrenman yaklaşımı.</p>
-          </div>
-        </div>
-        <div class="ages__grid">
-          <article class="age-card reveal">
-            <h3 class="age-card__num">4–7 <span>Yaş</span></h3>
-            <p>Futbola başlangıç, oyunla öğrenme ve temel motor beceriler</p>
-            <span class="age-card__arrow" aria-hidden="true"><i class="ri-arrow-right-line"></i></span>
-          </article>
-          <article class="age-card reveal">
-            <h3 class="age-card__num">8–10 <span>Yaş</span></h3>
-            <p>Teknik gelişim, pas, şut, koordinasyon</p>
-            <span class="age-card__arrow" aria-hidden="true"><i class="ri-arrow-right-line"></i></span>
-          </article>
-          <article class="age-card reveal">
-            <h3 class="age-card__num">11–14 <span>Yaş</span></h3>
-            <p>Taktik anlayış, fiziksel gelişim, takım oyununa geçiş</p>
-            <span class="age-card__arrow" aria-hidden="true"><i class="ri-arrow-right-line"></i></span>
-          </article>
-          <article class="age-card reveal">
-            <h3 class="age-card__num">15+ <span>Gelişim</span></h3>
-            <p>Lig düzeyinde rekabet, performans analizi, profesyonel yönlendirme</p>
-            <span class="age-card__arrow" aria-hidden="true"><i class="ri-arrow-right-line"></i></span>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <div class="marquee-wrap">
-    <div class="marquee" role="presentation">
-      <div class="marquee__track">
-        <div class="marquee__group"><span>KARAKTER</span><i class="marquee__star">✦</i><span>DİSİPLİN</span><i class="marquee__star">✦</i><span>TAKIM RUHU</span><i class="marquee__star">✦</i><span>GELİŞİM</span><i class="marquee__star">✦</i><span>FUTBOL</span><i class="marquee__star">✦</i><span>CENTİLMENLİK</span><i class="marquee__star">✦</i></div>
-        <div class="marquee__group" aria-hidden="true"><span>KARAKTER</span><i class="marquee__star">✦</i><span>DİSİPLİN</span><i class="marquee__star">✦</i><span>TAKIM RUHU</span><i class="marquee__star">✦</i><span>GELİŞİM</span><i class="marquee__star">✦</i><span>FUTBOL</span><i class="marquee__star">✦</i><span>CENTİLMENLİK</span><i class="marquee__star">✦</i></div>
-        <div class="marquee__group" aria-hidden="true"><span>KARAKTER</span><i class="marquee__star">✦</i><span>DİSİPLİN</span><i class="marquee__star">✦</i><span>TAKIM RUHU</span><i class="marquee__star">✦</i><span>GELİŞİM</span><i class="marquee__star">✦</i><span>FUTBOL</span><i class="marquee__star">✦</i><span>CENTİLMENLİK</span><i class="marquee__star">✦</i></div>
-        <div class="marquee__group" aria-hidden="true"><span>KARAKTER</span><i class="marquee__star">✦</i><span>DİSİPLİN</span><i class="marquee__star">✦</i><span>TAKIM RUHU</span><i class="marquee__star">✦</i><span>GELİŞİM</span><i class="marquee__star">✦</i><span>FUTBOL</span><i class="marquee__star">✦</i><span>CENTİLMENLİK</span><i class="marquee__star">✦</i></div>
-      </div>
-    </div>
-    </div>
-
-    <section class="section section--muted" aria-labelledby="philosophy-title">
-      <div class="container">
-        <div class="philosophy">
-          <div class="philosophy__media reveal">
-            <img src="/assets/gsk-huddle.jpg" alt="Menemen GSK antrenörü sporculara taktik anlatıyor" loading="lazy" width="1350" height="1800">
-          </div>
-          <div class="philosophy__content reveal">
-            <span class="section__eyebrow">Gelişim Felsefesi</span>
-            <h2 id="philosophy-title">Karakter, disiplin ve takım ruhu</h2>
-            <p>
-              Futbol branşımızın antrenör kadrosu, alanında uzman ve UEFA lisanslı eğitmenlerden oluşmaktadır.
-              Antrenörlerimiz, sadece sahada değil, gençlerin sosyal ve ahlaki gelişiminde de rol model olmayı hedeflemektedir.
-            </p>
-            <p>
-              Amacımız sadece iyi futbolcular değil; disiplinli, takım ruhuna sahip, centilmen, özgüvenli ve sorumluluk sahibi bireyler yetiştirmektir.
-            </p>
-            <div class="philosophy__pillars">
-              <div class="pillar">
-                <strong>Futbol</strong>
-                <span>Teknik ve taktik gelişim</span>
-              </div>
-              <div class="pillar">
-                <strong>Karakter</strong>
-                <span>Disiplin ve sorumluluk</span>
-              </div>
-              <div class="pillar">
-                <strong>Takım Ruhu</strong>
-                <span>Birlikte gelişim</span>
-              </div>
-              <div class="pillar">
-                <strong>Gelişim</strong>
-                <span>Sportif ve sosyal ilerleme</span>
-              </div>
-            </div>
-            <p style="margin-top: 24px;">
-              <a class="btn btn--outline-dark" href="/vizyon/">Vizyon &amp; Misyon</a>
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--light" aria-labelledby="coaches-title">
+    <section class="section section--muted" aria-labelledby="coaches-title">
       <div class="container">
         <div class="section__head">
           <div>
@@ -315,7 +268,7 @@
         <div class="coaches-grid">
           <article class="coach-card reveal">
             <div class="coach-card__media">
-              <img src="/assets/sonerarii.jpg" alt="Soner Arı" loading="lazy" width="480" height="600">
+              <img src="/assets/opt/sonerarii-960.webp" srcset="/assets/opt/sonerarii-480.webp 480w, /assets/opt/sonerarii-960.webp 960w, /assets/opt/sonerarii-1066.webp 1066w" sizes="(min-width: 1100px) 400px, (min-width: 700px) 45vw, 90vw" alt="Soner Arı" width="1066" height="1600" loading="lazy" decoding="async">
             </div>
             <div class="coach-card__body">
               <p class="coach-card__role">UEFA Lisanslı Profesyonel Futbol Antrenörü</p>
@@ -325,7 +278,7 @@
           </article>
           <article class="coach-card reveal">
             <div class="coach-card__media">
-              <img src="/assets/ridvan3.jpg?v=2" alt="Rıdvan Söylemez" loading="lazy" width="480" height="600">
+              <img src="/assets/opt/ridvan3-900.webp" srcset="/assets/opt/ridvan3-480.webp 480w, /assets/opt/ridvan3-900.webp 900w" sizes="(min-width: 1100px) 400px, (min-width: 700px) 45vw, 90vw" alt="Rıdvan Söylemez" width="900" height="1200" loading="lazy" decoding="async">
             </div>
             <div class="coach-card__body">
               <p class="coach-card__role">Beden Eğitimi Öğretmeni ve Antrenör</p>
@@ -335,7 +288,7 @@
           </article>
           <article class="coach-card reveal">
             <div class="coach-card__media">
-              <img src="/assets/fuat3.jpg" alt="Fuat Söylemez" loading="lazy" width="480" height="600">
+              <img src="/assets/opt/fuat3-960.webp" srcset="/assets/opt/fuat3-480.webp 480w, /assets/opt/fuat3-960.webp 960w, /assets/opt/fuat3-1200.webp 1200w" sizes="(min-width: 1100px) 400px, (min-width: 700px) 45vw, 90vw" alt="Fuat Söylemez" width="1200" height="1600" loading="lazy" decoding="async">
             </div>
             <div class="coach-card__body">
               <p class="coach-card__role">UEFA Lisanslı Futbol Antrenörü</p>
@@ -345,7 +298,7 @@
           </article>
           <article class="coach-card reveal">
             <div class="coach-card__media">
-              <img src="/assets/erenkahriman.jpg" alt="Eren Kahriman" loading="lazy" width="480" height="600">
+              <img src="/assets/opt/erenkahriman-399.webp" srcset="/assets/opt/erenkahriman-399.webp 399w" sizes="(min-width: 1100px) 400px, (min-width: 700px) 45vw, 90vw" alt="Eren Kahriman" width="399" height="501" loading="lazy" decoding="async">
             </div>
             <div class="coach-card__body">
               <p class="coach-card__role">UEFA Lisanslı Futbol Antrenörü</p>
@@ -355,7 +308,7 @@
           </article>
           <article class="coach-card reveal">
             <div class="coach-card__media">
-              <img src="/assets/hakankayalar.jpg" alt="Hakan Kayalar" loading="lazy" width="480" height="600">
+              <img src="/assets/opt/hakankayalar-167.webp" srcset="/assets/opt/hakankayalar-167.webp 167w" sizes="(min-width: 1100px) 400px, (min-width: 700px) 45vw, 90vw" alt="Hakan Kayalar" width="167" height="271" loading="lazy" decoding="async">
             </div>
             <div class="coach-card__body">
               <p class="coach-card__role">Gönüllü Antrenör</p>
@@ -367,7 +320,7 @@
       </div>
     </section>
 
-    <section class="section section--muted gallery-home" aria-labelledby="gallery-title">
+    <section class="section section--light" aria-labelledby="gallery-title">
       <div class="container">
         <div class="section__head">
           <div>
@@ -376,16 +329,36 @@
           </div>
           <a class="section__link" href="/gallery/">Tüm galeri <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
         </div>
-        <div class="gallery-editorial reveal">
-          <a class="gallery-item" href="/gallery/"><img src="/assets/gsk-lineup.jpg" alt="Menemen GSK yaş grubu takım fotoğrafı" loading="lazy" width="1350" height="1800"></a>
-          <a class="gallery-item" href="/gallery/"><img src="/assets/gsk-team2.jpg" alt="Menemen GSK antrenör ve sporcular" loading="lazy" width="1350" height="1800"></a>
-          <a class="gallery-item" href="/gallery/"><img src="/assets/gsk-match.jpg" alt="Menemen GSK maç anı" loading="lazy" width="1350" height="1800"></a>
-          <a class="gallery-item" href="/gallery/"><img src="/assets/gsk-drill.jpg" alt="Menemen GSK antrenman çalışması" loading="lazy" width="1350" height="1800"></a>
+        <div class="gallery-grid">
+          <a class="gallery-grid__item reveal" href="/assets/opt/gsk-lineup-1350.webp" data-lightbox="home" data-caption="Menemen GSK yaş grubu takım fotoğrafı">
+            <img src="/assets/opt/gsk-lineup-960.webp" srcset="/assets/opt/gsk-lineup-480.webp 480w, /assets/opt/gsk-lineup-960.webp 960w, /assets/opt/gsk-lineup-1350.webp 1350w" sizes="(min-width: 900px) 25vw, 50vw" alt="Menemen GSK yaş grubu takım fotoğrafı" width="1350" height="1800" loading="lazy" decoding="async">
+          </a>
+          <a class="gallery-grid__item reveal" href="/assets/opt/gsk-match-1350.webp" data-lightbox="home" data-caption="Menemen GSK maç anı">
+            <img src="/assets/opt/gsk-match-960.webp" srcset="/assets/opt/gsk-match-480.webp 480w, /assets/opt/gsk-match-960.webp 960w, /assets/opt/gsk-match-1350.webp 1350w" sizes="(min-width: 900px) 25vw, 50vw" alt="Menemen GSK maç anı" width="1350" height="1800" loading="lazy" decoding="async">
+          </a>
+          <a class="gallery-grid__item reveal" href="/assets/opt/fg7-1600.webp" data-lightbox="home" data-caption="Menemen GSK sporcuları maçta topla ilerliyor">
+            <img src="/assets/opt/fg7-960.webp" srcset="/assets/opt/fg7-480.webp 480w, /assets/opt/fg7-960.webp 960w, /assets/opt/fg7-1600.webp 1600w" sizes="(min-width: 900px) 25vw, 50vw" alt="Menemen GSK sporcuları maçta topla ilerliyor" width="1600" height="1068" loading="lazy" decoding="async">
+          </a>
+          <a class="gallery-grid__item reveal" href="/assets/opt/gsk-drill-1350.webp" data-lightbox="home" data-caption="Menemen GSK antrenman çalışması">
+            <img src="/assets/opt/gsk-drill-960.webp" srcset="/assets/opt/gsk-drill-480.webp 480w, /assets/opt/gsk-drill-960.webp 960w, /assets/opt/gsk-drill-1350.webp 1350w" sizes="(min-width: 900px) 25vw, 50vw" alt="Menemen GSK antrenman çalışması" width="1350" height="1800" loading="lazy" decoding="async">
+          </a>
+          <a class="gallery-grid__item reveal" href="/assets/opt/fg4-1600.webp" data-lightbox="home" data-caption="Menemen GSK sporcuları formalarıyla sıra halinde">
+            <img src="/assets/opt/fg4-960.webp" srcset="/assets/opt/fg4-480.webp 480w, /assets/opt/fg4-960.webp 960w, /assets/opt/fg4-1600.webp 1600w" sizes="(min-width: 900px) 25vw, 50vw" alt="Menemen GSK sporcuları formalarıyla sıra halinde" width="1600" height="1068" loading="lazy" decoding="async">
+          </a>
+          <a class="gallery-grid__item reveal" href="/assets/opt/gsk-walk-1350.webp" data-lightbox="home" data-caption="Menemen GSK sporcusu sahada">
+            <img src="/assets/opt/gsk-walk-960.webp" srcset="/assets/opt/gsk-walk-480.webp 480w, /assets/opt/gsk-walk-960.webp 960w, /assets/opt/gsk-walk-1350.webp 1350w" sizes="(min-width: 900px) 25vw, 50vw" alt="Menemen GSK sporcusu sahada" width="1350" height="1800" loading="lazy" decoding="async">
+          </a>
+          <a class="gallery-grid__item reveal" href="/assets/opt/gsk-team1-1350.webp" data-lightbox="home" data-caption="Menemen GSK takım fotoğrafı">
+            <img src="/assets/opt/gsk-team1-960.webp" srcset="/assets/opt/gsk-team1-480.webp 480w, /assets/opt/gsk-team1-960.webp 960w, /assets/opt/gsk-team1-1350.webp 1350w" sizes="(min-width: 900px) 25vw, 50vw" alt="Menemen GSK takım fotoğrafı" width="1350" height="1800" loading="lazy" decoding="async">
+          </a>
+          <a class="gallery-grid__item reveal" href="/assets/opt/gsk-sunset-1350.webp" data-lightbox="home" data-caption="Menemen GSK gün batımında antrenman">
+            <img src="/assets/opt/gsk-sunset-960.webp" srcset="/assets/opt/gsk-sunset-480.webp 480w, /assets/opt/gsk-sunset-960.webp 960w, /assets/opt/gsk-sunset-1350.webp 1350w" sizes="(min-width: 900px) 25vw, 50vw" alt="Menemen GSK gün batımında antrenman" width="1350" height="1800" loading="lazy" decoding="async">
+          </a>
         </div>
       </div>
     </section>
 
-    <section class="section section--light" aria-labelledby="faq-title">
+    <section class="section section--muted faq-section" aria-labelledby="faq-title">
       <div class="container">
         <div class="section__head">
           <div>
@@ -422,23 +395,23 @@
       </div>
     </section>
 
-    <section class="cta-band" aria-labelledby="cta-title">
-      <div class="cta-band__inner">
+    <section class="cta-final" aria-labelledby="cta-title">
+      <div class="container cta-final__inner reveal">
         <div>
-          <span class="section__eyebrow">Katıl</span>
-          <h2 id="cta-title">Menemen GSK’ya katıl</h2>
+          <span class="section__eyebrow">Ön Kayıt</span>
+          <h2 id="cta-title">Çocuğunuzun gelişim yolculuğu burada başlasın.</h2>
           <p>Profesyonel antrenörler eşliğinde çocuklarımızın gelişimini destekliyoruz. Ön kayıt formunu doldurarak bize ulaşabilirsiniz.</p>
         </div>
-        <div class="cta-band__actions">
-          <a class="btn btn--yellow" href="/kayit/">Ön Kayıt <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
-          <a class="btn btn--secondary" href="/iletisim/">Bize Ulaş</a>
+        <div class="cta-final__actions">
+          <a class="btn btn--navy btn--lg" href="/kayit/">Ön Kayıt Oluştur <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
+          <a class="btn btn--outline-navy btn--lg" href="https://wa.me/905321641555?text=Merhaba%2C%20Menemen%20GSK%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><i class="ri-whatsapp-line" aria-hidden="true"></i> WhatsApp ile İletişime Geç</a>
         </div>
       </div>
     </section>
 
     <div id="footer-placeholder"></div>
 
-    <script src="/menu.js?v=22"></script>
+    <script src="/menu.js?v=23"></script>
     <script>
       (function () {
         var CAMPAIGN_END = new Date("2026-11-30T23:59:59+03:00");
@@ -572,6 +545,7 @@
     <script src="/whatsapp.js"></script>
     <script src="/assets/vendor/motion-15.0.3.min.js"></script>
     <script src="/scroll-effects.js?v=2"></script>
-    <script src="/motion-effects.js"></script>
+    <script src="/motion-effects.js?v=2"></script>
+    <script src="/lightbox.js"></script>
   </body>
 </html>

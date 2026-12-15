@@ -50,20 +50,21 @@ document.addEventListener("DOMContentLoaded", function () {
             <p class="mobile-nav-hero__title">Keşfet</p>
           </div>
         </li>
-        <li class="link" data-index="01"><a href="/">Ana Sayfa</a></li>
+        <li class="link link--home" data-index="01"><a href="/">Ana Sayfa</a></li>
         <li class="link has-dropdown" data-index="02">
           <a href="/vizyon/" aria-haspopup="true">Kulübümüz <i class="ri-arrow-down-s-line" aria-hidden="true"></i></a>
           <div class="dropdown" role="menu">
             <a href="/vizyon/" role="menuitem">Vizyon &amp; Misyon</a>
-            <a href="/antrenor/" role="menuitem">Antrenörler</a>
-            <a href="/#yas-gruplari" role="menuitem">Yaş Grupları</a>
+            <a href="/#kulubumuz" role="menuitem">Kulüp Vitrini</a>
+            <a href="/#tanitim" role="menuitem">Tanıtım Videosu</a>
           </div>
         </li>
-        <li class="link" data-index="03"><a href="/program/">Antrenman Programı</a></li>
-        <li class="link" data-index="04"><a href="/antrenor/">Antrenörler</a></li>
-        <li class="link" data-index="05"><a href="/duyurular/">Duyurular</a></li>
-        <li class="link" data-index="06"><a href="/gallery/">Galeri</a></li>
-        <li class="link" data-index="07"><a href="/iletisim/">İletişim</a></li>
+        <li class="link" data-index="03"><a href="/#yas-gruplari">Yaş Grupları</a></li>
+        <li class="link" data-index="04"><a href="/antrenor/">Teknik Kadro</a></li>
+        <li class="link" data-index="05"><a href="/program/">Antrenman Programı</a></li>
+        <li class="link" data-index="06"><a href="/duyurular/">Duyurular</a></li>
+        <li class="link" data-index="07"><a href="/gallery/">Galeri</a></li>
+        <li class="link" data-index="08"><a href="/iletisim/">İletişim</a></li>
         <li class="mobile-nav-signature" aria-hidden="true">
           <span class="mobile-nav-signature__rule"></span>
           <p class="mobile-nav-signature__brand">Menemen Gelişim SK</p>
@@ -251,7 +252,9 @@ document.addEventListener("DOMContentLoaded", function () {
   navWrapper.querySelectorAll(".nav__links .link").forEach(function (item) {
     const link = item.querySelector(":scope > a");
     if (!link) return;
-    const href = normalizePath((link.getAttribute("href") || "").split("#")[0] || "/");
+    const rawHref = link.getAttribute("href") || "";
+    if (rawHref.indexOf("#") !== -1) return;
+    const href = normalizePath(rawHref || "/");
     if (href === current) {
       item.classList.add("active");
     }
