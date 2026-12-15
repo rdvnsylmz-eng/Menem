@@ -7,6 +7,7 @@
     window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var ease = [0.22, 1, 0.36, 1];
 
+  function intro() {
   if (M && M.animate && !reduce) {
     var heroItems = document.querySelectorAll(".g-hero .g-wrap > *");
     var heroImg = document.querySelector(".g-hero > img");
@@ -22,4 +23,10 @@
     }
   }
   root.classList.remove("js-intro");
+  }
+  if (root.classList.contains("splash-on")) {
+    document.addEventListener("splash:done", intro, { once: true });
+  } else {
+    intro();
+  }
 })();
