@@ -4246,7 +4246,7 @@ h1, h2, h3, h4, .section__header { font-family: var(--g-display); }
   gap: 24px;
 }
 .nav__logo img { height: 52px; width: 52px; }
-.nav__links { justify-content: flex-end; gap: 20px; }
+@media (min-width: 901px) { .nav__links { justify-content: flex-end; gap: 20px; } }
 .nav__links .link--home { display: none; }
 .nav__links .link > a {
   padding: 8px 0;
@@ -4709,4 +4709,13 @@ html.js-intro .g-hero .g-wrap > * { animation: g-failsafe 0s 2.5s forwards; }
 }
 @media (max-width: 900px) and (max-height: 760px) {
   body .nav__links.active .mobile-nav-signature { display: none; }
+}
+@media (max-width: 900px) {
+  /* never squeeze drawer rows on very short screens; scroll instead */
+  body .nav__links.active > * { flex-shrink: 0; }
+}
+@media (max-width: 900px) {
+  /* pack from the top so short screens scroll instead of clipping the header row */
+  body .nav__links.active { justify-content: flex-start; }
+  body .nav__links.active .mobile-nav-aside { margin-top: auto; }
 }
