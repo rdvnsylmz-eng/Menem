@@ -72,8 +72,64 @@
     }
     </script>
     <noscript><style>.reveal{opacity:1!important;transform:none!important;}</style></noscript>
+    <style>
+      /* Splash intro (first visit per session) */
+      .splash{display:none}
+      html.splash-on .splash{display:block;position:fixed;inset:0;z-index:3000;pointer-events:none;overflow:hidden}
+      html.splash-on body{overflow:hidden}
+      .splash__hole{position:absolute;left:50%;top:50%;width:0;height:0;border-radius:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 150vmax #0a1f44}
+      .splash__logo{position:absolute;left:50%;top:50%;width:112px;height:112px;margin:-56px 0 0 -56px;will-change:transform,opacity}
+    </style>
+    <script>
+      (function () {
+        try {
+          var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+          if (reduce || sessionStorage.getItem("splashSeen")) return;
+          sessionStorage.setItem("splashSeen", "1");
+          document.documentElement.classList.add("splash-on");
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body class="g-home">
+    <div class="splash" aria-hidden="true"><span class="splash__hole"></span><img class="splash__logo" src="/assets/logo.png" alt="" width="112" height="112"></div>
+    <script>
+      (function () {
+        var root = document.documentElement;
+        if (!root.classList.contains("splash-on")) return;
+        var splash = document.querySelector(".splash");
+        var hole = splash.querySelector(".splash__hole");
+        var logo = splash.querySelector(".splash__logo");
+        var done = false;
+        function finish() {
+          if (done) return;
+          done = true;
+          root.classList.remove("splash-on");
+          splash.remove();
+          document.dispatchEvent(new Event("splash:done"));
+        }
+        setTimeout(finish, 3000); // failsafe
+        if (!logo.animate) { setTimeout(finish, 400); return; }
+        function play() {
+          var ease = "cubic-bezier(0.7, 0, 0.84, 0)";
+          logo.animate(
+            [
+              { transform: "scale(1)", opacity: 1, offset: 0 },
+              { transform: "scale(0.86)", opacity: 1, offset: 0.35, easing: ease },
+              { transform: "scale(22)", opacity: 0, offset: 1 }
+            ],
+            { duration: 1000, delay: 250, fill: "forwards" }
+          );
+          var a = hole.animate(
+            [{ width: "0px", height: "0px" }, { width: "300vmax", height: "300vmax" }],
+            { duration: 620, delay: 630, easing: ease, fill: "forwards" }
+          );
+          a.onfinish = finish;
+        }
+        if (logo.complete) play();
+        else { logo.onload = play; logo.onerror = finish; }
+      })();
+    </script>
     <div class="popup-overlay" id="popupOverlay" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
       <div class="popup" id="popupBox">
         <img id="popupImage" src="/assets/popupg.jpg" alt="Menemen GSK Futbol Akademisi">
@@ -304,7 +360,7 @@
             if (document.body.classList.contains("nav-open")) return;
             document.getElementById("popupOverlay").style.display = "flex";
             sessionStorage.setItem(popupKey, "1");
-          }, 1000);
+          }, document.documentElement.classList.contains("splash-on") ? 2200 : 1000);
         };
       })();
 
@@ -413,6 +469,6 @@
     <script src="/whatsapp.js"></script>
     <script src="/assets/vendor/motion-15.0.3.min.js"></script>
     <script src="/scroll-effects.js?v=2"></script>
-    <script src="/motion-effects.js?v=3"></script>
+    <script src="/motion-effects.js?v=4"></script>
   </body>
 </html>
