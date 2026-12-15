@@ -2133,6 +2133,9 @@ body > header.header__container {
 .explore__grid .reveal:nth-child(4),
 .ages__grid .reveal:nth-child(4) { transition-delay: 0.18s; }
 
+/* Motion (motion.dev) drives the reveal; disable the CSS transition so they don't fight */
+.has-motion .reveal { transition: none; }
+
 @media (prefers-reduced-motion: reduce) {
   .reveal {
     opacity: 1;
