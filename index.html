@@ -26,7 +26,12 @@
       href="https://cdn.jsdelivr.net/npm/remixicon@3.4.0/fonts/remixicon.css"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/styles.css?v=74" />
+    <link rel="stylesheet" href="/styles.css?v=75" />
+    <script>
+      if (!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches)) {
+        document.documentElement.classList.add("js-intro");
+      }
+    </script>
 
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-QW8VXPZ7DR"></script>
     <script>
@@ -103,6 +108,27 @@
         <div class="hero__actions">
           <a class="btn btn--primary" href="/kayit/">Ön Kayıt <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
           <a class="btn btn--secondary" href="#tanitim">Tanıtımı İzle</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-band" aria-label="Kulüp özet bilgileri">
+      <div class="container stats-band__grid">
+        <div class="stat">
+          <span class="stat__num"><span data-count="4">4</span>+</span>
+          <span class="stat__label">Yaşından itibaren futbol</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num"><span data-count="4">4</span></span>
+          <span class="stat__label">Yaş grubu</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num"><span data-count="5">5</span></span>
+          <span class="stat__label">Kişilik teknik kadro</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num">UEFA</span>
+          <span class="stat__label">Lisanslı antrenörler</span>
         </div>
       </div>
     </section>
@@ -223,6 +249,17 @@
         </div>
       </div>
     </section>
+
+    <div class="marquee-wrap">
+    <div class="marquee" role="presentation">
+      <div class="marquee__track">
+        <div class="marquee__group"><span>KARAKTER</span><i class="marquee__star">✦</i><span>DİSİPLİN</span><i class="marquee__star">✦</i><span>TAKIM RUHU</span><i class="marquee__star">✦</i><span>GELİŞİM</span><i class="marquee__star">✦</i><span>FUTBOL</span><i class="marquee__star">✦</i><span>CENTİLMENLİK</span><i class="marquee__star">✦</i></div>
+        <div class="marquee__group" aria-hidden="true"><span>KARAKTER</span><i class="marquee__star">✦</i><span>DİSİPLİN</span><i class="marquee__star">✦</i><span>TAKIM RUHU</span><i class="marquee__star">✦</i><span>GELİŞİM</span><i class="marquee__star">✦</i><span>FUTBOL</span><i class="marquee__star">✦</i><span>CENTİLMENLİK</span><i class="marquee__star">✦</i></div>
+        <div class="marquee__group" aria-hidden="true"><span>KARAKTER</span><i class="marquee__star">✦</i><span>DİSİPLİN</span><i class="marquee__star">✦</i><span>TAKIM RUHU</span><i class="marquee__star">✦</i><span>GELİŞİM</span><i class="marquee__star">✦</i><span>FUTBOL</span><i class="marquee__star">✦</i><span>CENTİLMENLİK</span><i class="marquee__star">✦</i></div>
+        <div class="marquee__group" aria-hidden="true"><span>KARAKTER</span><i class="marquee__star">✦</i><span>DİSİPLİN</span><i class="marquee__star">✦</i><span>TAKIM RUHU</span><i class="marquee__star">✦</i><span>GELİŞİM</span><i class="marquee__star">✦</i><span>FUTBOL</span><i class="marquee__star">✦</i><span>CENTİLMENLİK</span><i class="marquee__star">✦</i></div>
+      </div>
+    </div>
+    </div>
 
     <section class="section section--muted" aria-labelledby="philosophy-title">
       <div class="container">
@@ -535,5 +572,6 @@
     <script src="/whatsapp.js"></script>
     <script src="/assets/vendor/motion-15.0.3.min.js"></script>
     <script src="/scroll-effects.js?v=2"></script>
+    <script src="/motion-effects.js"></script>
   </body>
 </html>
