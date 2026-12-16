@@ -4719,3 +4719,10 @@ html.js-intro .g-hero .g-wrap > * { animation: g-failsafe 0s 2.5s forwards; }
   body .nav__links.active { justify-content: flex-start; }
   body .nav__links.active .mobile-nav-aside { margin-top: auto; }
 }
+
+/* Deepsport mark */
+.g-sys--logo .g-sys__icon { height: 48px; width: auto; margin-inline: 8px 4px; }
+.g-sys--logo span .g-sys__mark { display: block; margin-bottom: 6px; }
+.g-footer__sys { display: inline-flex; align-items: center; gap: 10px; }
+.g-footer__systems .g-footer__sys img { height: 32px; }
+.g-footer__systems .g-footer__sys b { letter-spacing: 0.02em; text-transform: none; }
