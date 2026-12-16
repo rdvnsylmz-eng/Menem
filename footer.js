@@ -45,7 +45,7 @@ document.addEventListener("DOMContentLoaded", function () {
         </div>
         <div class="g-footer__systems">
           <span>Kullandığımız sistemler</span>
-          <b>Deepsport</b>
+          <span class="g-footer__sys"><img src="/assets/opt/deepsport-80.webp" srcset="/assets/opt/deepsport-80.webp 1x, /assets/opt/deepsport-160.webp 2x" alt="" width="36" height="32" loading="lazy" /><b>Deepsport</b></span>
           <img src="/assets/opt/soybis360-160.webp" srcset="/assets/opt/soybis360-160.webp 1x, /assets/opt/soybis360-320.webp 2x" alt="Soybis360 spor okulları yönetim bilgi sistemi" width="51" height="44" loading="lazy" />
         </div>
         <div class="g-footer__bar">
