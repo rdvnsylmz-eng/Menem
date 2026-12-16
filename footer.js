@@ -44,9 +44,17 @@ document.addEventListener("DOMContentLoaded", function () {
           </div>
         </div>
         <div class="g-footer__systems">
-          <span>Kullandığımız sistemler</span>
-          <span class="g-footer__sys"><img src="/assets/opt/deepsport-80.webp" srcset="/assets/opt/deepsport-80.webp 1x, /assets/opt/deepsport-160.webp 2x" alt="" width="36" height="32" loading="lazy" /><b>Deepsport</b></span>
-          <img src="/assets/opt/soybis360-160.webp" srcset="/assets/opt/soybis360-160.webp 1x, /assets/opt/soybis360-320.webp 2x" alt="Soybis360 spor okulları yönetim bilgi sistemi" width="51" height="44" loading="lazy" />
+          <span class="g-footer__label">Kullandığımız sistemler</span>
+          <div class="g-footer__logos">
+            <div class="g-footer__sys">
+              <img src="/assets/opt/deepsport-80.webp" srcset="/assets/opt/deepsport-80.webp 1x, /assets/opt/deepsport-160.webp 2x" alt="" width="48" height="44" loading="lazy" />
+              <span><b>Deepsport</b><small>Performans testleri</small></span>
+            </div>
+            <div class="g-footer__sys">
+              <img src="/assets/opt/soybis360-160.webp" srcset="/assets/opt/soybis360-160.webp 1x, /assets/opt/soybis360-320.webp 2x" alt="" width="48" height="44" loading="lazy" />
+              <span><b>Soybis360</b><small>Spor okulları yönetim sistemi</small></span>
+            </div>
+          </div>
         </div>
         <div class="g-footer__bar">
           <p>© ${year} Menemen Gelişim Spor Kulübü. Tüm hakları saklıdır.</p>

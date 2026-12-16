@@ -4413,17 +4413,12 @@ h1, h2, h3, h4, .section__header { font-family: var(--g-display); }
 .g-footer h4 { font-family: var(--g-display); font-size: 1.05rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #fff; margin: 0 0 16px; }
 .g-footer ul { list-style: none; margin: 0; padding: 0; }
 .g-footer li { margin-bottom: 10px; line-height: 1.5; }
-.g-footer__systems { margin-top: 64px; padding-top: 28px; border-top: 1px solid rgba(255, 255, 255, 0.1); display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; font-size: 0.85rem; }
-.g-footer__systems span { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #8fa0bc; }
-.g-footer__systems img { height: 44px; width: auto; }
-.g-footer__systems b { font-family: var(--g-display); font-size: 1.2rem; color: #fff; letter-spacing: 0.02em; }
 .g-footer__bar { margin-top: 28px; border-top: 1px solid rgba(255, 255, 255, 0.1); padding: 22px 0; display: flex; justify-content: space-between; gap: 8px; font-size: 0.85rem; }
 @media (max-width: 900px) { .g-footer__cols { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 600px) {
   .g-footer { padding-top: 64px; }
   .g-footer__cols { grid-template-columns: 1fr; gap: 36px; }
   .g-footer__bar { flex-direction: column; }
-  .g-footer__systems { margin-top: 48px; }
 }
 
 /* WhatsApp button matches the system */
@@ -4723,6 +4718,24 @@ html.js-intro .g-hero .g-wrap > * { animation: g-failsafe 0s 2.5s forwards; }
 /* Deepsport mark */
 .g-sys--logo .g-sys__icon { height: 48px; width: auto; margin-inline: 8px 4px; }
 .g-sys--logo span .g-sys__mark { display: block; margin-bottom: 6px; }
-.g-footer__sys { display: inline-flex; align-items: center; gap: 10px; }
-.g-footer__systems .g-footer__sys img { height: 32px; }
-.g-footer__systems .g-footer__sys b { letter-spacing: 0.02em; text-transform: none; }
+
+/* Footer: systems we use */
+.g-footer__systems { margin-top: 64px; padding-top: 28px; border-top: 1px solid rgba(255, 255, 255, 0.1); display: flex; align-items: center; gap: 20px 32px; }
+.g-footer__label { flex-shrink: 0; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #8fa0bc; }
+.g-footer__logos { display: grid; grid-template-columns: repeat(2, minmax(0, 260px)); gap: 12px; }
+.g-footer__sys { display: flex; align-items: center; gap: 14px; min-height: 72px; padding: 12px 16px; border: 1px solid rgba(255, 255, 255, 0.12); border-radius: var(--g-r); }
+.g-footer__sys img { flex-shrink: 0; width: 48px; height: 44px; object-fit: contain; }
+.g-footer__sys b { display: block; font-family: var(--g-display); font-size: 1.2rem; font-weight: 700; line-height: 1.1; color: #fff; }
+.g-footer__sys small { display: block; margin-top: 2px; font-size: 0.8rem; line-height: 1.35; color: #8fa0bc; }
+@media (max-width: 600px) {
+  .g-footer__systems { margin-top: 48px; flex-direction: column; align-items: stretch; gap: 14px; }
+  .g-footer__logos { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .g-footer__sys { flex-direction: column; align-items: flex-start; gap: 10px; padding: 14px; }
+  /* keep the copyright clear of the WhatsApp and back-to-top buttons */
+  .g-footer__bar { padding-bottom: 140px; }
+}
+@media (max-width: 600px) {
+  .g-footer__cols { grid-template-columns: 1fr 1fr; gap: 36px 20px; }
+  .g-footer__cols > :first-child,
+  .g-footer__cols > :last-child { grid-column: 1 / -1; }
+}
