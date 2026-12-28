@@ -43,11 +43,18 @@ document.addEventListener("DOMContentLoaded", function () {
           <a href="/vizyon/" aria-haspopup="true">Hakkımızda <i class="ri-arrow-down-s-line" aria-hidden="true"></i></a>
           <div class="dropdown" role="menu">
             <a href="/vizyon/" role="menuitem">Vizyon &amp; Misyon</a>
+            <a href="/cocuk-guvenligi/" role="menuitem">Çocuk Güvenliği</a>
             <a href="/#tanitim" role="menuitem">Tanıtım Videosu</a>
             <a href="/gallery/" role="menuitem">Galeri</a>
           </div>
         </li>
-        <li class="link" data-index="03"><a href="/program/">Futbol Akademisi</a></li>
+        <li class="link has-dropdown" data-index="03">
+          <a href="/egitim-modelimiz/" aria-haspopup="true">Futbol Akademisi <i class="ri-arrow-down-s-line" aria-hidden="true"></i></a>
+          <div class="dropdown" role="menu">
+            <a href="/egitim-modelimiz/" role="menuitem">Eğitim Modelimiz</a>
+            <a href="/program/" role="menuitem">Antrenman Programı</a>
+          </div>
+        </li>
         <li class="link" data-index="04"><a href="/#yas-gruplari">Takımlarımız</a></li>
         <li class="link" data-index="05"><a href="/antrenor/">Antrenörlerimiz</a></li>
         <li class="link" data-index="06"><a href="/#performans">Performans Merkezi</a></li>
@@ -93,8 +100,8 @@ document.addEventListener("DOMContentLoaded", function () {
     announce.setAttribute("aria-label", "Duyuru");
     announce.innerHTML = `
       <div class="container site-announce__inner">
-        <p><span class="site-announce__badge">Yeni</span> Misafirimiz <strong>Ataşehir 1881 Spor Kulübü</strong> ile hafta sonu hazırlık maçları gerçekleştirdik — teşekkürlerimizle.</p>
-        <a href="/duyurular/atasehir-1881-tesekkur/">Detayı oku <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
+        <p><span class="site-announce__badge">Haber</span> Dört sporcumuz Fenerbahçe Fikirtepe Tesisleri’nde iki günlük antrenman deneyimi yaşadı.</p>
+        <a href="/duyurular/fenerbahce-antrenman-deneyimi/">Detayı oku <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
       </div>
     `;
     navWrapper.insertAdjacentElement("afterend", announce);
@@ -246,7 +253,7 @@ document.addEventListener("DOMContentLoaded", function () {
     if (href === current) {
       item.classList.add("active");
     }
-    if (current === "/vizyon/" && item.classList.contains("has-dropdown")) {
+    if (item.querySelector('.dropdown a[href="' + current + '"]')) {
       item.classList.add("active");
     }
     if (current.indexOf("/duyurular/") === 0 && href === "/duyurular/") {

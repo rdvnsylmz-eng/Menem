@@ -21,6 +21,7 @@ document.addEventListener("DOMContentLoaded", function () {
             <ul>
               <li><a href="/vizyon/">Hakkımızda</a></li>
               <li><a href="/antrenor/">Antrenörlerimiz</a></li>
+              <li><a href="/cocuk-guvenligi/">Çocuk Güvenliği</a></li>
               <li><a href="/duyurular/">Haberler</a></li>
               <li><a href="/gallery/">Galeri</a></li>
             </ul>
@@ -28,6 +29,7 @@ document.addEventListener("DOMContentLoaded", function () {
           <nav aria-label="Akademi">
             <h4>Akademi</h4>
             <ul>
+              <li><a href="/egitim-modelimiz/">Eğitim Modelimiz</a></li>
               <li><a href="/program/">Antrenman Programı</a></li>
               <li><a href="/#yas-gruplari">Yaş Grupları</a></li>
               <li><a href="/#performans">Performans Merkezi</a></li>
