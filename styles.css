@@ -4199,7 +4199,9 @@ body > header.header__container {
 
 body { font-family: var(--g-sans); color: var(--g-text); }
 h1, h2, h3, h4, .section__header { font-family: var(--g-display); }
-:focus-visible { outline: 3px solid var(--g-turq); outline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--g-turq); outline-offset: 3px; box-shadow: 0 0 0 3px var(--g-navy); }
+/* Kesik köşeli düğmelerde çerçeve dışarıda kesildiği için içeride gösterilir */
+.btn--primary:focus-visible, .btn--yellow:focus-visible, .g-btn-gold:focus-visible { outline-color: var(--g-navy); outline-offset: -7px; box-shadow: none; }
 
 /* ---------- Buttons (shared by all pages) ---------- */
 .btn {
@@ -4790,7 +4792,7 @@ html.js-intro .g-hero .g-wrap > * { animation: g-failsafe 0s 2.5s forwards; }
 .em-jump{display:flex;flex-wrap:wrap;gap:10px}
 .em-jump a{padding:13px 20px;border:1px solid rgba(255,255,255,.35);border-radius:var(--g-r);font-weight:700;color:#fff;transition:background .2s,color .2s}
 .em-jump a:hover{background:#fff;color:var(--g-navy)}
-.em-age{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,88px);align-items:center;padding-top:clamp(48px,7vw,96px);scroll-margin-top:60px}
+.em-age{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,88px);align-items:center;padding-top:clamp(48px,7vw,96px);scroll-margin-top:0}
 .em-age:nth-of-type(even) figure{order:2}
 .em-age figure{margin:0}
 .em-age img{display:block;width:100%;height:auto;aspect-ratio:5/6;object-fit:cover;border-radius:var(--g-r)}
@@ -4816,7 +4818,7 @@ html.js-intro .g-hero .g-wrap > * { animation: g-failsafe 0s 2.5s forwards; }
   .em-hero__photo{aspect-ratio:1/1;clip-path:polygon(0 9%,100% 0,100% 100%,0 100%)}
   .em-split--rev figure{order:-1}
   .em-train .em-photo img{min-height:0;aspect-ratio:4/3}
-  .em-age{gap:26px}
+  .em-age{gap:26px;scroll-margin-top:-24px}
   .em-age:nth-of-type(even) figure{order:0}
   .em-age img{aspect-ratio:1/1}
   .em-photo--gold::before{left:-8px;bottom:-8px}
@@ -4833,3 +4835,6 @@ html.js-intro .g-hero .g-wrap > * { animation: g-failsafe 0s 2.5s forwards; }
   .em-jump{display:grid;grid-template-columns:1fr 1fr}
   .em-jump a{text-align:center}
 }
+.em-after .g-link{padding:14px 0 2px}
+.em-skip{position:absolute;left:12px;top:-80px;z-index:9999;padding:14px 20px;background:var(--g-navy);color:#fff;font-weight:700;border-radius:var(--g-r)}
+.em-skip:focus{top:12px}
