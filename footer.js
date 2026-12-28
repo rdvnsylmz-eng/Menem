@@ -21,6 +21,7 @@ document.addEventListener("DOMContentLoaded", function () {
             <ul>
               <li><a href="/vizyon/">Hakkımızda</a></li>
               <li><a href="/antrenor/">Antrenörlerimiz</a></li>
+              <li><a href="/cocuk-guvenligi/">Çocuk Güvenliği</a></li>
               <li><a href="/duyurular/">Haberler</a></li>
               <li><a href="/gallery/">Galeri</a></li>
             </ul>
