@@ -48,7 +48,13 @@ document.addEventListener("DOMContentLoaded", function () {
             <a href="/gallery/" role="menuitem">Galeri</a>
           </div>
         </li>
-        <li class="link" data-index="03"><a href="/program/">Futbol Akademisi</a></li>
+        <li class="link has-dropdown" data-index="03">
+          <a href="/egitim-modelimiz/" aria-haspopup="true">Futbol Akademisi <i class="ri-arrow-down-s-line" aria-hidden="true"></i></a>
+          <div class="dropdown" role="menu">
+            <a href="/egitim-modelimiz/" role="menuitem">Eğitim Modelimiz</a>
+            <a href="/program/" role="menuitem">Antrenman Programı</a>
+          </div>
+        </li>
         <li class="link" data-index="04"><a href="/#yas-gruplari">Takımlarımız</a></li>
         <li class="link" data-index="05"><a href="/antrenor/">Antrenörlerimiz</a></li>
         <li class="link" data-index="06"><a href="/#performans">Performans Merkezi</a></li>
@@ -247,7 +253,7 @@ document.addEventListener("DOMContentLoaded", function () {
     if (href === current) {
       item.classList.add("active");
     }
-    if ((current === "/vizyon/" || current === "/cocuk-guvenligi/") && item.classList.contains("has-dropdown")) {
+    if (item.querySelector('.dropdown a[href="' + current + '"]')) {
       item.classList.add("active");
     }
     if (current.indexOf("/duyurular/") === 0 && href === "/duyurular/") {
