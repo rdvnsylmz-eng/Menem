@@ -4531,7 +4531,7 @@ h1, h2, h3, h4, .section__header { font-family: var(--g-display); }
 .g-tag{display:inline-block;margin-top:22px;padding:8px 14px;font-weight:700;font-size:.85rem;color:var(--g-ink);background:var(--g-gold);border-radius:2px}
 
 /* F coaches portrait rail */
-.g-coaches{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.g-coaches{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
 .g-coach figure{position:relative;overflow:hidden;border-radius:var(--g-r);background:var(--g-surface)}
 .g-coach img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 18%;filter:saturate(.95);transition:transform .9s var(--g-ease)}
 .g-coach:hover img{transform:scale(1.04)}
